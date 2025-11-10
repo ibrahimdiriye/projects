@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+	<head>
+
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<link rel="stylesheet" href="style.css">
+
+		<title>
+			test page 1
+		</title>
+	</head>
+
+	<body>
+		<h3>Form Registration</h3><br>
+
+		<div class="gradient-block">
+
+		<form>
+			<label for="fname">First Name: </label> <br>
+			<input type="text" name="fname" id="fname" required ><br>
+			<label for="lname">Last Name: </label><br>
+			<input type="text" name="lname"id="lname" required ><br>
+			<label for="email">Email: </label><br>
+			<input type="email" name="email" id="email" required ><br>
+			<label for="sex"> Sex: </label><br>
+			<input type="radio" name="Sex" id="Female" value="female">
+			<label for="Female">Female</label><br>
+			<input type="radio" name="Sex" id="Male" value="Male">
+			<label for="Male">Male</label><br>
+
+			<label for="course">Choose Courses</label><br>
+			<input type="checkbox" id="APACHE" name="course[]" value="Apache">
+			<label for="APACHE">APACHE</label><br>
+			<input type="checkbox" id="PHP" name="course[]" value="PHP">
+			<label for="PHP">PHP</label><br>
+			<input type="checkbox" id="MySQL" name="course[]" value="MySQL">
+			<label for="MySQL">MySQL</label><br>
+
+			<h3>How did you find out about us?</h3>
+			<select name="fruits" id="fruits">
+				<option value="TikTok">🍎 TikTok</option>
+				<option value="YouTube">🍌 YouTube</option>
+				<option value="Instagram">🍊 Instagram</option>
+			</select><br>
+
+			<label for="textbox">Text Box</label><br>
+			<textarea name="message" rows="5" cols="40" placeholder="Write content..."></textarea> <br>
+
+			<label for="cert">Upload Cert</label><br>
+			<input type="file" name="upload"><br>
+
+
+
+			<input type="submit" name="submit">
+
+		</form>
+		</div>
+	</body>
+</html>
+
+

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #d8d4aa;
+      padding: 30px;
+    }
+
+    .form-container {
+      width: 450px;
+      margin: auto;
+      background-color: #eeeec9;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: maroon;
+      margin-bottom: 15px;
+      text-align: centre;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .gender-group,
+    .hobbies-group {
+      margin: 10px 0;
+    }
+
+    .gender-group input,
+    .hobbies-group input {
+      margin-right: 5px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .submit-btn {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .submit-btn input {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .submit-btn input:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Personal Details</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name">
+
+      <label for="password">Password:</label>
+      <input type="password" id="password">
+
+      <label for="email">E-mail ID:</label>
+      <input type="email" id="email">
+
+      <div class="gender-group">
+        <label>Gender:</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female">
+<label for="female">Female</label>
+      </div>
+
+      <label for="contact">Contact:</label>
+      <input type="text" id="contact">
+
+      <h2>Educational Qualification</h2>
+
+      <label for="degree">Degree:</label>
+      <select id="degree">
+        <option>-- Select Group --</option>
+      </select>
+
+      <label for="engineering">Engineering:</label>
+      <select id="engineering">
+        <option>-- Select Group --</option>
+      </select>
+
+      <div class="hobbies-group">
+        <label>Hobbies:</label>
+        <input type="checkbox" id="chess">
+        <label for="chess">Playing Chess</label>
+        <input type="checkbox" id="books">
+        <label for="books">Reading Books</label>
+      </div>
+
+      <h2>Address</h2>
+      <textarea rows="4"></textarea>
+
+      <label for="resume">Attach Resume:</label>
+      <input type="file" id="resume">
+
+      <div class="submit-btn">
+        <input type="submit" value="SUBMIT">
+      </div>
+    </form>
+  </div>
+</body>
+</html>

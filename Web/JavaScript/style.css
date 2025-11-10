@@ -1,0 +1,45 @@
+body {
+    background-color: black;
+    align-items: center;
+    color: white;
+    text-align: center;
+}/* General styles */
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: gray;
+    cursor: progress;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    width: auto;
+    min-width: fit-content;
+    display: inline-block;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Styles for the clickable paragraph */
+p {
+    cursor: pointer;
+    padding: 15px;
+    background-color: grey;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+p:hover {
+    background-color: #FF0000;
+
+}

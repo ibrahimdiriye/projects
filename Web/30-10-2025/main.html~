@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>
+			Hello, World!
+		</title>
+		
+		<link rel="stylesheet" href="css/mainStyle.css">
+	</head>
+
+	<body>
+		<div class="container">
+			<!-- heading-->
+			<section class="heading-section">
+				<h2> Main Example</h2>
+				<h3>Subheading Example</h3>
+			</section>
+
+			<!--paragraph-->
+			<section class="paragraph-section">
+				<h2> Paragraph</h2>
+				<p id="demo-paragraph">
+				lorem ipsum dolor sit amet<br>
+				<em>lorem ipsum dolor sit amet</em>
+				</p>
+			</section>
+
+			<hr>
+		<!-- image -->
+			<section class="image-section">
+				<h2>Click me!!!</h2>
+				<img src="images/pingu.png">
+			</section>
+	</body>
+</html>
+
+
